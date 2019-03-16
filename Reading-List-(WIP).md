@@ -22,6 +22,10 @@ A work-in-progress reading list for background related to the overscripted datas
 * A Survey on Web Tracking: Mechanisms, Implications, and Defenses 
   * DOI: 10.1109/JPROC.2016.2637878
   * https://upcommons.upc.edu/bitstream/handle/2117/108437/web_tracking_survey-postprint.pdf
+* The Web's Sixth Sense
+  * Looks at stateless tracking for mobile, but along the way updates regular fingerprinting techniques.
+  * Of particular interest is the fact that they released their code: https://sensor-js.xyz/
+  * https://dl.acm.org/citation.cfm?doid=3243734.3243860
 * How Unique Is Your Web Browser? (Eckersley 2010)
   * https://link.springer.com/chapter/10.1007/978-3-642-14527-8_1
   * Introduces browser fingerprinting
