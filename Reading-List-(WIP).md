@@ -25,7 +25,7 @@ A work-in-progress reading list for background related to the overscripted datas
 * The Web's Sixth Sense
   * Looks at stateless tracking for mobile, but along the way updates regular fingerprinting techniques.
   * Of particular interest is the fact that they released their code: https://sensor-js.xyz/
-  * https://dl.acm.org/citation.cfm?doid=3243734.3243860
+  * https://sensor-js.xyz/webs-sixth-sense-ccs18.pdf
 * How Unique Is Your Web Browser? (Eckersley 2010)
   * https://panopticlick.eff.org/static/browser-uniqueness.pdf
   * Introduces browser fingerprinting
