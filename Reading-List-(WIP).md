@@ -27,7 +27,7 @@ A work-in-progress reading list for background related to the overscripted datas
   * Of particular interest is the fact that they released their code: https://sensor-js.xyz/
   * https://dl.acm.org/citation.cfm?doid=3243734.3243860
 * How Unique Is Your Web Browser? (Eckersley 2010)
-  * https://link.springer.com/chapter/10.1007/978-3-642-14527-8_1
+  * https://panopticlick.eff.org/static/browser-uniqueness.pdf
   * Introduces browser fingerprinting
   * The original EFF paper
 * The Web Never Forgets: Persistent Tracking Mechanisms in the Wild
