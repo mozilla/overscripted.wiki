@@ -12,7 +12,7 @@ A work-in-progress reading list for background related to the overscripted datas
 * Online Tracking: A 1-million-site Measurement and Analysis
   * Introduces crawling and OpenWPM
   * Gives an overview of a variety of tracking mechanisms
-  * http://doi.acm.org/10.1145/2976749.2978313
+  * http://randomwalker.info/publications/OpenWPM_1_million_site_tracking_measurement.pdf
 * Tracking the Trackers
   * https://www.ghostery.com/lp/study/
   * Nice tracking overview
@@ -31,9 +31,7 @@ A work-in-progress reading list for background related to the overscripted datas
   * Introduces browser fingerprinting
   * The original EFF paper
 * The Web Never Forgets: Persistent Tracking Mechanisms in the Wild
-  * More good Englehardt stuff, but was trying for some diversity
-  * http://doi.acm.org/10.1145/2660267.2660347
-
+  * https://www.ftc.gov/system/files/documents/public_comments/2015/10/00064-98109.pdf
 
 
 
