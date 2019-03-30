@@ -14,8 +14,9 @@ A work-in-progress reading list for background related to the overscripted datas
   * Gives an overview of a variety of tracking mechanisms
   * http://randomwalker.info/publications/OpenWPM_1_million_site_tracking_measurement.pdf
 * Tracking the Trackers
-  * https://www.ghostery.com/lp/study/
-  * Nice tracking overview
+  * http://josepmpujol.net/public/papers/pujolTrackingTheTrackers.pdf
+  * https://www.ghostery.com/wp-content/themes/ghostery/images/campaigns/tracker-study/Ghostery_Study_-_Tracking_the_Trackers.pdf (ghostery study)
+  * Nice tracking overview. Turns out there are TWO studies called tracking the trackers. They're both from the same author group though and relate to each other.
 * Device fingerprinting for augmenting web authentication
   * Summarizes in detail browser fingerprinting techniques
   * http://people.scs.carleton.ca/~paulv/papers/acsac2016-device-fingerprinting.pdf
