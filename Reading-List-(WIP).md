@@ -32,7 +32,10 @@ A work-in-progress reading list for background related to the overscripted datas
   * Introduces browser fingerprinting
   * The original EFF paper
 * The Web Never Forgets: Persistent Tracking Mechanisms in the Wild
+  * Study of canvas fingerprinting, evercookies and use of "cookie syncing" in conjunction with evercookies 
   * https://www.ftc.gov/system/files/documents/public_comments/2015/10/00064-98109.pdf
-
-
-
+* Browser Fingerprinting: A survey
+  * Explains how fingerprint technique works and where it stems from 
+  * Overview of the composition of modern fingerprints
+  * Systematize existing defense solutions
+  * https://arxiv.org/pdf/1905.01051.pdf
